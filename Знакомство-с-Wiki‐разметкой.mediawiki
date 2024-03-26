@@ -1,3 +1,4 @@
+==Форматирование текста==
 {|class=wikitable
 | Разметка
 | Результат
@@ -12,13 +13,45 @@
 |'''''жирный курсив'''''
 |}
 
-=Заголовки=
-== Level 2 ==
-
+==Заголовки==
+Для создания заголовка ставиться знак '''<nowiki>= </nowiki>''' ‎<br /> Чем больше знаков '''<nowiki>= </nowiki>''' , тем глубже уровень заголовка
+__NOTOC__
 === Level 3 ===
-
 ==== Level 4 ====
-
 ===== Level 5 =====
-
 ====== Level 6 ======
+
+==Списки==
+===Маркированный список===
+* Список начинается со знака <nowiki> * </nowiki>
+** увеличивая - опускаемся на уровень ниже
+*** ещё ниже
+* Второй пункт маркированного списка
+Чтобы закончить, нужно начать новую строку. ‎<br /> Нумерованный список работает аналогично, но используется знак <nowiki>#</nowiki>.
+
+===Mix списков===
+# пункт 1
+# пункт 2
+#* подпункт 1
+#* подпункт 2
+# пункт 3
+#; термин в пункте 3
+#: определение термина
+
+==HTML tags в Wiki-разметке==
+{|class=wikitable
+| style="width: 50%"| HTML tag
+| style="width: 80%"| Результат
+|-
+| <nowiki> <ins>Inserted</ins> </nowiki> <br /> or <br /> <nowiki> <u>Underline</u> </nowiki> 
+| <ins>Inserted</ins> <br /> or <br /> <u>Underline</u>
+|-
+| <nowiki> <s>Strike-through</s> </nowiki> <br /> or <br /> <nowiki> <del>Deleted</del> </nowiki>
+| <s>Strike-through</s> <br /> or <br /> <del>Deleted</del>
+|-
+|Text before <br /> <nowiki> <blockquote>Blockquote</blockquote> </nowiki>  <br /> Text after
+|Text before  <blockquote>Blockquote</blockquote> Text after
+|-
+|
+|
+|}
