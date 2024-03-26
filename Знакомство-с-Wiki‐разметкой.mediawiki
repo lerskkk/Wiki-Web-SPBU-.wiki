@@ -1,4 +1,4 @@
-==Форматирование текста==
+=Форматирование текста=
 {|class=wikitable
 | Разметка
 | Результат
@@ -40,18 +40,37 @@ __NOTOC__
 
 ==HTML tags в Wiki-разметке==
 {|class=wikitable
-| style="width: 50%"| HTML tag
-| style="width: 80%"| Результат
+| -
+| HTML tag
+| Результат
 |-
+| Нижнее подчеркивание
 | <nowiki> <ins>Inserted</ins> </nowiki> <br /> or <br /> <nowiki> <u>Underline</u> </nowiki> 
 | <ins>Inserted</ins> <br /> or <br /> <u>Underline</u>
 |-
+| Зачеркивание
 | <nowiki> <s>Strike-through</s> </nowiki> <br /> or <br /> <nowiki> <del>Deleted</del> </nowiki>
 | <s>Strike-through</s> <br /> or <br /> <del>Deleted</del>
 |-
+| Блок-цитата
 |Text before <br /> <nowiki> <blockquote>Blockquote</blockquote> </nowiki>  <br /> Text after
 |Text before  <blockquote>Blockquote</blockquote> Text after
 |-
-|
-|
+| Комментирование
+|<nowiki><!-- This is a comment --> Comments are visible only in the edit zone.</nowiki>
+|<!-- This is a comment --> Comments are visible only in the edit zone.
+|-
+| Предварительное форматирование
+|<nowiki> <pre>Text is '''preformatted''' and ''markups'' </nowiki> <br /> <nowiki> '''''cannot''''' be done</pre> </nowiki>
+|<pre>Text is '''preformatted''' and ''markups'' <br /> '''''cannot''''' be done</pre> 
+|-
+| Предварительное форматирование + стиль текста
+|<nowiki><pre style="color: red"> Text is '''preformatted''' with a style and </nowiki> <br /> <nowiki>''markups'' '''''cannot''''' be done </pre> </nowiki>
+|<pre style="color: red"> Text is '''preformatted''' with a style and <br />''markups'' '''''cannot''''' be done </pre> 
 |}
+
+=Ссылки=
+
+=Изображения=
+
+<img src="https://www.pravilamag.ru/upload/img_cache/114/1141e3214a1146cfa23e94fb3049e271_ce_640x399x0x255_cropped_1332x888.jpeg" width="50px">
