@@ -29,7 +29,7 @@ __NOTOC__
 * Второй пункт маркированного списка
 Чтобы закончить, нужно начать новую строку. ‎<br /> Нумерованный список работает аналогично, но используется знак <nowiki>#</nowiki>.
 
-===Mix списков===
+===Комбинированные списки===
 # пункт 1
 # пункт 2
 #* подпункт 1
@@ -39,6 +39,7 @@ __NOTOC__
 #: определение термина
 
 ==HTML tags в Wiki-разметке==
+Кроме специальных знаков Wiki-разметки, возможно использование некоторых HTML tags.
 {|class=wikitable
 | -
 | HTML tag
@@ -76,11 +77,16 @@ __NOTOC__
 |Результат
 |-
 |Внутренние ссылки 
+|<nowiki>[<nowiki>[Projects]</nowiki>]</nowiki>
+|[[Projects]]
+|-
 |Внешние ссылки
-[[Projects]]
-==Внешние ссылки==
-{|class=wikitable
-|
+|<nowiki>[https://docs.google.com/presentation/d/1JqSnVg9Ih4WH0EydV7Lztp6YdJJVYq_TLxMRQy5aZGM/edit?usp=sharing Презентация Wiki]</nowiki>
+|[https://docs.google.com/presentation/d/1JqSnVg9Ih4WH0EydV7Lztp6YdJJVYq_TLxMRQy5aZGM/edit?usp=sharing Презентация Wiki]
+|}
 
 =Изображения=
+Изображения добавляются 
+*с использованием HTML tags (по адресу изображения) 
+*Изображения, хранящиеся на сервере MediaWiki, как правило можно вставить как вики-ссылку, используя префикс пространства имён «File:»
 <img src="https://www.pravilamag.ru/upload/img_cache/114/1141e3214a1146cfa23e94fb3049e271_ce_640x399x0x255_cropped_1332x888.jpeg" width="50px">
