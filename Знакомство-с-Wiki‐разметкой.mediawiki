@@ -82,7 +82,7 @@ __NOTOC__
 |-
 |Внешние ссылки
 |<nowiki>[https://docs.google.com/presentation/d/1JqSnVg9Ih4WH0EydV7Lztp6YdJJVYq_TLxMRQy5aZGM/edit?usp=sharing Презентация Wiki]</nowiki>
-|[https://docs.google.com/presentation/d/1JqSnVg9Ih4WH0EydV7Lztp6YdJJVYq_TLxMRQy5aZGM/edit?usp=sharing Презентация Wiki]
+|[https://docs.google.com/presentation/d/1JqSnVg9Ih4WH0EydV7Lztp6YdJJVYq_TLxMRQy5aZGM/edit?usp=sharing Презентация Wiki] <br /> [https://docs.google.com/document/d/1NOfaa24iluy_KDCjoenRsEAGK8BE0ONH56vQ-RRjGdA/edit?usp=sharing Описание слайдов]
 |}
 
 =Изображения=
